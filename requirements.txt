@@ -1,0 +1,3 @@
+gradio
+mypy
+flake8
